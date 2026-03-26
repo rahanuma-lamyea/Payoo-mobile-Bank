@@ -1,7 +1,7 @@
 //login button functionality
 document.getElementById('loginButton').addEventListener('click', function(event) {
     event.preventDefault(); 
-    const mobileNumber=01799838585;
+    const mobileNumber=01712345678;
     const pinNumber=1234;
     const mobileNumberValue=document.getElementById('mobile-number').value;
     const mobileConverted=parseInt(mobileNumberValue);
