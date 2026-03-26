@@ -107,12 +107,18 @@ document.getElementById('withdraw-btn').addEventListener('click', function(e){
 });
 document.getElementById('transfer-submit').addEventListener('click', function(e){
  e.preventDefault();
+ const id=getinputvalue('transfer-id');
  const amount=getinputvaluenumber('transfer-amount');
  const pinNumber=getinputvalue('transfer-pin');
  const availableBalance=getinputtext('available-balance');
  if(pinNumber!==validPin){
      alert('Invalid pin. Please try again.');
      return;
+ }
+ if(id.length<11){
+    alert('Please enter a valid account number.');
+    return;
+
  }
  if(amount > availableBalance || amount <= 0){
      alert('Insufficient balance.');
